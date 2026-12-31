@@ -1,0 +1,29 @@
+Tariq License
+=============
+
+Copyright (c) 2026 Akasha Azhar. All rights reserved.
+
+1. Free for noncommercial use. You may download, install and use Tariq free of charge for any noncommercial purpose: at
+   home, for study, for research, for your own projects. You may make copies for yourself, and pass on unchanged copies of
+   Tariq free of charge, together with this license.
+
+2. Not allowed:
+   - selling or renting Tariq, or charging for access to it;
+   - sharing modified copies of Tariq;
+   - reverse engineering, decompiling or disassembling Tariq, except where the law allows it and this cannot be excluded;
+   - removing copyright or license notices.
+
+3. Commercial use needs written permission. Commercial use is any use for a business or to earn money. Write to
+   contact@akashaazhar.com.
+
+4. What you make is yours. This license makes no claim on your models, your prompts or the text you create with Tariq. The
+   models you use have licenses of their own.
+
+5. Third-party software. Tariq includes software of others, such as llama.cpp, NVIDIA cuBLAS, Python and Nuitka's runtime
+   library. Those parts keep their own licenses, which are in the folder "licenses", and this license does not limit the
+   rights they give you.
+
+6. No warranty. Tariq is provided "as is", without warranty of any kind. As far as the law allows, the author is not
+   liable for any damage that comes from using Tariq or from not being able to use it.
+
+7. These permissions end if you break this license. The author keeps every right that is not given here.
